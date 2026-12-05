@@ -1,14 +1,13 @@
 // Entry for make.fun bounty u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.
 //
-// The excuse: a three-paragraph heart-pour deserves a considered reply,
-// but it arrived at the exact moment a gas-station taquito occupied one
-// hand — so the greasy thumb's entire emotional range collapsed to the
-// one letter it could commit to.
+// The excuse: a real three-paragraph reply was written, honest and
+// everything — then the phone died at 1%, and when it came back to life
+// the only part of the sender it could resurrect was the K.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ENTRY =
-  "I read your three paragraphs with a gas-station taquito in one hand, and K was the only letter my greasy thumb could commit to.";
+  "I wrote you a real reply — all three paragraphs back, honest and everything — then my phone died at 1%, and when it came back to life the only part of me it could resurrect was the K.";
 
 // The bounty gate: one line, 1–280 characters. Also reject leading or
 // trailing whitespace and any carriage return — the entry is one excuse on
